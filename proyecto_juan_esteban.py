@@ -1,5 +1,4 @@
-
-def validar_numero(texto, minimo, maximo):
+def validar_numero(texto, minimo, maximo): #Se define los valores como aceptados para ingresar y que el programa funcione
     """Recibe: texto (str), minimo y maximo (float) permitidos.
     Devuelve: (True, valor float) si el texto es un numero dentro del rango;
     (False, None) en cualquier otro caso."""
@@ -23,11 +22,9 @@ else:
 if validar_numero("hola", 1, 10) == (False, None):
     print("OK   validar_numero: texto no numerico")
 else:
-    print("ERROR validar_numero: texto no numerico")
+    print("ERROR validar_numero: texto no numerico") #Puede devolver true o false o el número convertido si no funciona (none)
 
-
-
-ACEITES = {"ISO VG 32": 1500.0, "ISO VG 46": 2500.0, "ISO VG 68": 4000.0} 
+ACEITES = {"ISO VG 32": 1500.0, "ISO VG 46": 2500.0, "ISO VG 68": 4000.0} #Aquí se hace la función que busca el nombre del aceite según el coeficiente de amortiguamiento c
 
 
 def coeficiente_viscosidad(nombre_aceite):
@@ -47,9 +44,7 @@ if coeficiente_viscosidad("10W40") is None:
 else:
     print("ERROR coeficiente_viscosidad: aceite desconocido")
 
-
-
-def probar():
+def probar(): # Aquí se prueban casos donde ya se sabe como funcionan antes de agregar todo el código para validar que funcione correctamente esta parte
     """Recibe: nada.
     Devuelve: nada (imprime OK o ERROR por cada uno de los 7 casos y el total)."""
     casos = [
