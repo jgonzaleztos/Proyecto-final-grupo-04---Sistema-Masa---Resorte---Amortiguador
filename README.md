@@ -66,9 +66,9 @@ Fuera del bache: y = 0 y y' = 0.
 ## Archivos
 
 - Commits de cada integrante — contiene las funciones base y pruebas por celda.
-- Simulación_de_suspensión_de_un_vehiculo_al_pasar_un_bache.ipynb — Codigo unificado del programa
+- Funciones_Sistema_Masa_Resorte_Amortiguador_Grupo04_Entrega1.py — Codigo unificado del programa.
 - Menu_Simulacion_de_Suspecion_de_un_vehiculo_al_pasar_un_bache.py — simulación completa con menú.
-- README.md — este documento.
+- README.md — el documento presente.
 
 ## Cómo ejecutar
 
