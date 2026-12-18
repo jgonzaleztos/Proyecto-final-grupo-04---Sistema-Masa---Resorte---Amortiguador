@@ -179,8 +179,6 @@ for x in posiciones:
     tiempo = tiempo + 0.1
 
 
-# NOTA: calcular_paso no venía en los archivos enviados. Está escrita según lo acordado por el grupo
-# (modelo con bache y Euler semi-implicito). Juan Ángel debe revisarla o reemplazarla por la suya.
 def calcular_paso(x, v, t, m, k, c_base, c_max, umbral, h, ancho, velocidad, dt):   # Definición de la función que avanza un paso
     """
     Recibe: la posición x (m), la velocidad v (m/s), el tiempo t (s), la masa m, la rigidez k,
