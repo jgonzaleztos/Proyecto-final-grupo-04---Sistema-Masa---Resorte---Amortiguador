@@ -85,8 +85,7 @@ def amortiguador_activo(c_base, c_max, v, umbral):   # Definición de la funció
 
 # Prueba del amortiguador:
 
-# Caso 1: OK
-
+# Caso 1: ok
 resultado = amortiguador_activo(1500, 4000, 0.03, 0.15)
 esperado = 1500
 
@@ -96,8 +95,7 @@ else:
     print("Caso 1: ERROR")
 
 
-# Caso 2: OK
-
+# Caso 2: ok
 resultado = amortiguador_activo(1500, 4000, 0.20, 0.15)
 esperado = 4000
 
@@ -107,8 +105,7 @@ else:
     print("Caso 2: ERROR")
 
 
-# Caso 3: OK
-
+# Caso 3: ok
 resultado = amortiguador_activo(1500, 4000, -0.25, 0.15)
 esperado = 4000
 
@@ -118,8 +115,7 @@ else:
     print("Caso 3: ERROR")
 
 
-# Caso 4: ERROR
-
+# Caso 4: error
 resultado = amortiguador_activo(1500, 4000, 0.08, 0.15)
 esperado = 4000
 
@@ -128,8 +124,7 @@ if resultado == esperado:
 else:
     print("Caso 4: ERROR")
 
-
-# Caso 5: ERROR
+# Caso 5: error
 
 resultado = amortiguador_activo(1500, 4000, 0.35, 0.15)
 esperado = 1500
