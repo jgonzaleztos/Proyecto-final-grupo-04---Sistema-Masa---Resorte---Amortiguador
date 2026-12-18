@@ -46,10 +46,7 @@ Fuera del bache: y = 0 y y' = 0.
 
 - Entrega1.ipynb — Entrega 1: funciones base y pruebas por celda.
 - Simulación_de_suspensión_de_un_vehiculo_al_pasar_un_bache.ipynb — Entrega 2: simulación completa con menú.
-- Guion_Sustentacion.tex / Guion_Sustentacion.pdf — guion de sustentación.
 - README.md — este documento.
-
-> Nota: en la carpeta superior (Programación/) también están las copias de trabajo Proyecto_final_grupo_04_Sistema_Masa_Resorte_Amortiguador.ipynb y Simulación_de_suspensión_de_un_vehiculo_al_pasar_un_bache.ipynb.
 
 ## Cómo ejecutar
 
@@ -57,8 +54,6 @@ Fuera del bache: y = 0 y y' = 0.
 2. Ejecutar las celdas en orden (de arriba hacia abajo).
 3. En la Entrega 1, la celda final ejecuta probar() y deben verse 7 pruebas con OK.
 4. En la Entrega 2, ejecutar la celda de funciones y luego la celda del menú; interactuar con las opciones en consola.
-
-No requiere instalar librerías externas: usa Python estándar y math.
 
 ## Funciones (Entrega 1)
 
