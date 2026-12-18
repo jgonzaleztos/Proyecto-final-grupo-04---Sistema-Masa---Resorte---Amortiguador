@@ -65,10 +65,11 @@ Fuera del bache: y = 0 y y' = 0.
 
 ## Archivos
 
-- Commits de cada integrante — contiene las funciones base y pruebas por celda.
-- Funciones_Sistema_Masa_Resorte_Amortiguador_Grupo04_Entrega1.py — Codigo unificado del programa.
-- Menu_Simulacion_de_Suspecion_de_un_vehiculo_al_pasar_un_bache.py — simulación completa con menú.
-- README.md — el documento presente.
+1. Funciones_Sistema_Masa_Resorte_Amortiguador_Grupo04_Entrega1.py — Codigo unificado del programa.
+2. Menu_Simulacion_de_Suspecion_de_un_vehiculo_al_pasar_un_bache.py — simulación completa con menú.
+3. Commits de cada integrante — contiene las funciones base y pruebas por celda.
+4. README.md — el documento presente.
+5. Links de las funciones en el colab para probar su funcionamiento
 
 ## Cómo ejecutar
 
