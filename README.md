@@ -65,8 +65,9 @@ Fuera del bache: y = 0 y y' = 0.
 
 ## Archivos
 
-- Entrega1.ipynb — Entrega 1: funciones base y pruebas por celda.
-- Simulación_de_suspensión_de_un_vehiculo_al_pasar_un_bache.ipynb — Entrega 2: simulación completa con menú.
+- Commits de cada integrante — contiene las funciones base y pruebas por celda.
+- Simulación_de_suspensión_de_un_vehiculo_al_pasar_un_bache.ipynb — Codigo unificado del programa
+- Menu_Simulacion_de_Suspecion_de_un_vehiculo_al_pasar_un_bache.py — simulación completa con menú.
 - README.md — este documento.
 
 ## Cómo ejecutar
