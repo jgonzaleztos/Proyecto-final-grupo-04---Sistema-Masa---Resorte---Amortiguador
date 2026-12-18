@@ -12,14 +12,23 @@ Proyecto de *Programación de Computadores (2026-II)*. Simula la suspensión de 
 ## Como funciona el proyecto
 
 - Para el planteamiento de las funciones se manejo un algoritmo base el cual fue:
+- 
 1.Establecer los datos necesarios para configurar el sistema de suspensión.
+  
 2.Realizar los cálculos matemáticos necesarios para caracterizar el comportamiento del sistema.
+
 3.Diseñar estructuras condicionales para clasificar el comportamiento y tomar decisiones según las condiciones establecidas.
+
 4.Determinar cómo influye la irregularidad del camino sobre el sistema.
+
 5.Evaluar las condiciones de vibración para seleccionar el comportamiento del amortiguador electrónico.
+
 6.Organizar y almacena la información obtenida durante el proceso.
+
 7.Comprobar que los datos sean correctos y que las funciones produzcan los resultados esperados.
+
 8.Presentar los resultados de los cálculos y las comprobaciones realizadas.
+
 
 - Lógica central: el programa recibe información, la procesa, evalúa las condiciones del sistema, toma decisiones y verifica los resultados para representar el comportamiento de una suspensión vehicular.
 
