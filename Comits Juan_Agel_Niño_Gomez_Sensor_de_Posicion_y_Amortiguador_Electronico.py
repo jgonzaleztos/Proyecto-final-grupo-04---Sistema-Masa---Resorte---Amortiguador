@@ -66,8 +66,7 @@ def sensor_posicion(x, t):
     else:
         print("Caso 7: ERROR")
 
-#Esta funcion la cambie por que la anterior estaba planteada no muy bien desde el inicio, pero fue dificil cambiarla por la anteriot
-# por lo que estaba integrada con el resto del codigo y el menu.
+#Esta funcion decidi reescribirla de una forma que me parecia mas eficiente, pero no se pudo integrar con la unificada, que habia sido hecha con la version anterior de esta funcion por que empezaba a causar errores.
 
  #---------------------------------------------------------------------------------------------------------
 
