@@ -11,7 +11,19 @@ Proyecto de *Programación de Computadores (2026-II)*. Simula la suspensión de 
 
 ## Como funciona el proyecto
 
-La carrocería se modela como una masa m apoyada en un resorte k y un amortiguador c. El bache es la entrada del camino y(t), con profundidad h, ancho ancho y velocidad de paso velocidad.
+- Para el planteamiento de las funciones se manejo un algoritmo base el cual fue:
+1.Establecer los datos necesarios para configurar el sistema de suspensión.
+2.Realizar los cálculos matemáticos necesarios para caracterizar el comportamiento del sistema.
+3.Diseñar estructuras condicionales para clasificar el comportamiento y tomar decisiones según las condiciones establecidas.
+4.Determinar cómo influye la irregularidad del camino sobre el sistema.
+5.Evaluar las condiciones de vibración para seleccionar el comportamiento del amortiguador electrónico.
+6.Organizar y almacena la información obtenida durante el proceso.
+7.Comprobar que los datos sean correctos y que las funciones produzcan los resultados esperados.
+8.Presentar los resultados de los cálculos y las comprobaciones realizadas.
+
+- Lógica central: el programa recibe información, la procesa, evalúa las condiciones del sistema, toma decisiones y verifica los resultados para representar el comportamiento de una suspensión vehicular.
+
+- La carrocería se modela como una masa m apoyada en un resorte k y un amortiguador c. El bache es la entrada del camino y(t), con profundidad h, ancho ancho y velocidad de paso velocidad.
 
 Ecuaciones usadas:
 
@@ -60,14 +72,14 @@ Fuera del bache: y = 0 y y' = 0.
 | Integrante | Carrera | Funciones |
 |---|---|---|
 | Jerónimo Lozano | Mecánica | frecuencia_natural, caracterizar_suspension, estado_bache |
-| Juan Ángel Niño | Eléctrica | amortiguador_activo, calcular_paso (en la versión integrada) / sensor_posicion |
+| Juan Ángel Niño | Eléctrica | amortiguador_activo, sensor_posicion |
 | Juan Esteban González | Química | validar_numero, coeficiente_viscosidad, probar() |
 
 Cada función tiene su prueba. La función probar() reúne casos conocidos y reporta OK/ERROR.
 
 ## Menú (Entrega 2)
 
-El programa se controla desde menu() y se repite hasta elegir 0:
+El programa se controla desde menu() y se repite hasta elegir 0, en el caso cual el programa se reinicia, las opciones son las siguientes:
 
 1. Definir el sistema (parámetros y aceite)
 2. Simular el bache
