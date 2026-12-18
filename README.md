@@ -12,7 +12,7 @@ Proyecto de *Programación de Computadores (2026-II)*. Simula la suspensión de 
 ## Como funciona el proyecto
 
 - Para el planteamiento de las funciones se manejo un algoritmo base el cual fue:
-- 
+
 1.Establecer los datos necesarios para configurar el sistema de suspensión.
   
 2.Realizar los cálculos matemáticos necesarios para caracterizar el comportamiento del sistema.
