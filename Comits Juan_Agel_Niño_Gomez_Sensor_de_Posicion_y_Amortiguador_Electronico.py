@@ -85,15 +85,56 @@ def amortiguador_activo(c_base, c_max, v, umbral):   # Definición de la funció
 
 # Prueba del amortiguador:
 
-c_base = 1500
-c_max = 4000
-umbral = 0.15
+# Caso 1: OK
 
-velocidades = [0.03, 0.08, 0.12, 0.20, 0.35, -0.25, 0.05]
+resultado = amortiguador_activo(1500, 4000, 0.03, 0.15)
+esperado = 1500
 
-for v in velocidades:
+if resultado == esperado:
+    print("Caso 1: OK")
+else:
+    print("Caso 1: ERROR")
 
-    c = amortiguador_activo(c_base, c_max, v, umbral)
 
-    print("Velocidad:", v, "m/s",
-          "| Amortiguamiento:", c, "N·s/m")
+# Caso 2: OK
+
+resultado = amortiguador_activo(1500, 4000, 0.20, 0.15)
+esperado = 4000
+
+if resultado == esperado:
+    print("Caso 2: OK")
+else:
+    print("Caso 2: ERROR")
+
+
+# Caso 3: OK
+
+resultado = amortiguador_activo(1500, 4000, -0.25, 0.15)
+esperado = 4000
+
+if resultado == esperado:
+    print("Caso 3: OK")
+else:
+    print("Caso 3: ERROR")
+
+
+# Caso 4: ERROR
+
+resultado = amortiguador_activo(1500, 4000, 0.08, 0.15)
+esperado = 4000
+
+if resultado == esperado:
+    print("Caso 4: OK")
+else:
+    print("Caso 4: ERROR")
+
+
+# Caso 5: ERROR
+
+resultado = amortiguador_activo(1500, 4000, 0.35, 0.15)
+esperado = 1500
+
+if resultado == esperado:
+    print("Caso 5: OK")
+else:
+    print("Caso 5: ERROR")
