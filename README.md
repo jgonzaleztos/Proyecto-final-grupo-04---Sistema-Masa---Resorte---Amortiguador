@@ -97,4 +97,5 @@ El programa se controla desde menu() y se repite hasta elegir 0:
 
 ## Uso de IA
 
-Se usó IA como apoyo para organizar la estructura del código, revisar errores, redactar comentarios/explicaciones y preparar la documentación.
+Se usó IA como apoyo para organizar la estructura del código, pues en un inicio estaba muy desordenada, revisar errores, hacer mas comprensibles los comentarios, y preparar la documentación, corrigiendo errores de redacción y con la claridad de lo escrito.
+
